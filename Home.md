@@ -5,8 +5,8 @@
 
 
 ### Team 25: Boyo
-* Tomohiro Ohkubo - 27466929
-* William Floyd - 24489458
+* Tomohiro Ohkubo
+* William Floyd
 
 
 
