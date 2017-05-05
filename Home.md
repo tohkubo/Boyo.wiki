@@ -51,7 +51,7 @@ Arduino Car kit including:
 Car frame
 Battery pack
 
-In order for a robot to be fully functional, several components need to be attached: For its eyes, we use an ultrasonic sensor (Fig. 1) that mounts on top of a servo motor (Fig. 2) to oscillate with a 180˚ range of freedom. For the body, we decided on an Arduino Car kit that includes a wooden-board chassis (Fig. 3) that could accommodate for the two wheels and the motors (Fig. 4), as well as for the batteries (Fig. 5) and the PYNQ-Z1 board (Fig. 6), which will have the motor driver and possibly the arduino shield along with it (Fig. 7). To top all of this off, we will be using jumper wires (Fig. 8) to connect the appropriate parts together. 
+In order for a robot to be fully functional, several components need to be attached: For its eyes, we use an ultrasonic sensor (Fig. 1) that mounts on top of a servo motor ([servo](https://github.com/tohkubo/Boyo/wiki#servo)) to oscillate with a 180˚ range of freedom. For the body, we decided on an Arduino Car kit that includes a wooden-board chassis (Fig. 3) that could accommodate for the two wheels and the motors (Fig. 4), as well as for the batteries (Fig. 5) and the PYNQ-Z1 board (Fig. 6), which will have the motor driver and possibly the arduino shield along with it (Fig. 7). To top all of this off, we will be using jumper wires (Fig. 8) to connect the appropriate parts together. 
 
 ### Servo
 ![Servo](https://cdn-merchant.ganipara.com/assets/7907/product/214630/venti_8-1485096753.jpg)
